@@ -1,0 +1,229 @@
+/*common css start*/ 
+body{
+    margin: 0;
+    font-family: "playfairdisplay",serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #000000;
+}
+.width100{
+    width: 100%;
+}
+/*common css end*/
+
+/*header start*/
+header{
+    padding: 45px 0;
+}
+.container{
+    overflow: hidden;
+    margin: 0 auto;
+    width: 90%;
+}
+.logo{
+    margin-top: 12px;
+    float: left;
+    width: 12%
+}
+.logo a{}
+.logo img{
+    width: 100%;
+} 
+.menu{
+    float: right;
+    width: 70%;
+}
+.menu ul{
+    float: right;
+    padding: 0 auto;
+}
+.menu ul li{
+    float: left;
+    list-style: none;
+}
+.menu ul li a{
+    display: inline-block;
+    margin: 0 46px;
+    color: #626262;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-bottom: 1px solid transparent;
+    transition: .33s linear;
+}
+.menu ul li:last-child a{
+    margin-right: 0;
+}
+.menu ul li a:hover{
+    border-bottom: 1px solid #626262;
+}
+/*header end*/
+/* banner start*/
+.banner{}
+.container{}
+.b-img{}
+.banner-img{}
+/* banner end*/
+/*airticle start*/
+.airticle{
+    padding: 100px 0 30px;
+}
+.container2{
+    margin: 0 auto;
+    overflow: hidden;
+    width: 80%;
+    color: #626262;
+}
+.a_content{}
+.c_light{
+    margin: 0;
+    font-family: "ubuntu", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.c_title{
+    margin: 20px 0 25px;
+    font-size: 30px;
+    font-weight: 400;
+}
+.c_text{
+    margin: 0;
+    line-height: 24px;
+}
+.a_link{
+    margin-top: 45px;
+    display: inline-block;
+    color: #626262;
+    text-decoration: none;
+}
+/*airticle end*/
+/*blog start*/
+.blog{
+    overflow: hidden;
+    padding: 0 0 100px;
+}
+.frist_blog{
+    margin-top: 70px;
+    box-sizing: border-box;
+    width: 47%;
+    float: left;
+}
+.fb_img{
+    margin-bottom: 25px;
+}
+.frist_blog:nth-child(even){
+    margin-left: 6%;
+}
+/*blog end*/
+/*newsletter start*/
+.newsletter{
+    background-color: #f0f0f0;
+    padding: 70px 0;
+}
+.signup{
+    text-align: center;
+    padding: 0 0;
+}
+.sign_h1{
+    color: #333333;
+    margin-top: 0;
+    margin-bottom: 70px;
+}
+.sign_form{
+    position: relative;
+    width: 400px;
+    margin: 0 auto;
+}
+.sign_form input{
+    font-family: "playfairdisplay",serif;
+    font-size: 14px;
+    color: #626262;
+    width: 345px;
+    height: 45px;
+    border: none;
+    border-bottom: 1px solid #333333;
+    background: transparent;
+    padding-left: 5px;
+    padding-right: 45px;
+}
+.sign_form input:focus{
+    outline: 0;
+}
+.sign_form button{
+    position: absolute;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    top: 15px;
+    right: 0;
+}
+.sign_form button:focus{
+    outline: 0;
+}
+.sign_button img{}
+/*newsletter end*/
+/*load start*/
+.blog2{
+    padding: 30px 0 100px;   
+}
+.load{
+    text-align: center;
+}
+.c_btn{
+    margin: 100px 0 50px;
+    padding: 17px 35px;
+    background-color: #ffffff;
+    border: 2px solid #626262;
+    font-family: "playfairdisplay", serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #626262;
+    line-height: 24px;
+    cursor: pointer;
+    transition: transform 0.33s linear;
+}
+.c_btn:hover{
+    background-color: #626262;
+    color: #ffffff;
+}
+/*load end*/
+/*footer start*/
+footer{
+    background-color:#f0f0f0 ;
+    padding: 40px 0;
+}
+.f_left{
+    width: 45%;
+    float: left;
+}
+f_ul_c{
+    overflow: hidden;
+}
+.f_ul{
+    margin: 0;
+    padding: 0;
+}
+.f_left ul li,.f_right ul li{
+    float: left;
+    list-style: none;
+}
+.f_left ul li a{
+    margin-right: 15px;
+    display: inline-block;
+    color: #626262;
+    text-decoration: none;
+}
+.f_right{
+    width: 45%;
+    float: right;
+}
+.f_right ul{
+    float: right;
+}
+.f_right ul li span{}
+.f_right ul li a{
+    display: inline-block;
+    margin-left: 15px;
+}
+.f_right ul li a img{}
+/*footer end*/
